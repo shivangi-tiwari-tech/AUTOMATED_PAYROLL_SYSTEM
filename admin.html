@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <h1>Admin Dashboard</h1>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h2>Add Employees</h2>
+            <button onclick="addEmployee()">Add</button>
+        </div>
+
+        <div class="card">
+            <h2>Generate Requests</h2>
+            <button onclick="generateRequest()">Generate</button>
+        </div>
+
+        <div class="card">
+            <h2>View Performance</h2>
+            <button onclick="viewPerformance()">View</button>
+        </div>
+
+    </div>
+
+    <div class="logout">
+        <button onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
